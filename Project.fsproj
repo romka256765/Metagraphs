@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Types.fs" />
+    <Compile Include="Membership.fs" />
+    <Compile Include="LinguisticVariable.fs" />
+    <Compile Include="FuzzyOps.fs" />
+    <Compile Include="Inference.fs" />
+    <Compile Include="Defuzzyfication.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
